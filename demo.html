@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter Demo - Example Conversions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        .demo-section {
+            margin-bottom: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+        }
+        .demo-section h2 {
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+        .example {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #ffd700;
+        }
+        .example strong {
+            color: #ffd700;
+        }
+        .cta {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cta a {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        .cta a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255,215,0,0.3);
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .feature-list li:before {
+            content: "✓";
+            color: #ffd700;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Universal Unit Converter Demo</h1>
+        
+        <div class="demo-section">
+            <h2>✨ Smart Input Examples</h2>
+            <div class="example">
+                <strong>Natural Language:</strong> "1.5 million joules" → 416.67 Wh
+            </div>
+            <div class="example">
+                <strong>Number Words:</strong> "fifty centimeters" → 0.5 m
+            </div>
+            <div class="example">
+                <strong>Abbreviations:</strong> "1.5M bytes" → 1.4 GB
+            </div>
+            <div class="example">
+                <strong>International:</strong> "50 lacs" → 5M (5 million)
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2>📊 Conversion Categories</h2>
+            <ul class="feature-list">
+                <li>Length (meters, inches, miles, etc.)</li>
+                <li>Area (square meters, acres, hectares)</li>
+                <li>Volume (liters, gallons, cubic feet)</li>
+                <li>Weight (kilograms, pounds, ounces)</li>
+                <li>Temperature (Celsius, Fahrenheit, Kelvin)</li>
+                <li>Energy (joules, watt-hours, calories)</li>
+                <li>Power (watts, kilowatts, horsepower)</li>
+                <li>Data (bytes, megabytes, gigabytes)</li>
+                <li>Time (seconds, hours, days, years)</li>
+                <li>Numbers (thousands, millions, lacs, crores)</li>
+            </ul>
+        </div>
+
+        <div class="demo-section">
+            <h2>🎯 Real-World Examples</h2>
+            <div class="example">
+                <strong>Energy:</strong> "1000 joules" → 0.278 Wh (battery capacity)
+            </div>
+            <div class="example">
+                <strong>Distance:</strong> "5 kilometers" → 3.11 mi (running distance)
+            </div>
+            <div class="example">
+                <strong>Temperature:</strong> "98.6°F" → 37°C (body temperature)
+            </div>
+            <div class="example">
+                <strong>Data:</strong> "2.5 GB" → 2.5 GB (file size)
+            </div>
+            <div class="example">
+                <strong>Weight:</strong> "150 pounds" → 68.04 kg (body weight)
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2>💡 Advanced Features</h2>
+            <ul class="feature-list">
+                <li>Auto-detection of units from input text</li>
+                <li>Human-readable output formatting</li>
+                <li>Alternative format options (scientific, rounded, etc.)</li>
+                <li>Recent conversions history</li>
+                <li>One-click copy to clipboard</li>
+                <li>Quick unit swapping</li>
+                <li>Responsive design for all devices</li>
+                <li>No internet connection required</li>
+            </ul>
+        </div>
+
+        <div class="cta">
+            <a href="index.html">🚀 Try the Converter Now!</a>
+        </div>
+    </div>
+</body>
+</html> 
